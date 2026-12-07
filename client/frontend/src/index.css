@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Libre+Baskerville:wght@400;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root{
+    font-family: 'DM Sans', sans-serif;
+    color: #25231f;
+    background: #e9e5dc;
+}
+
+body{
+    margin: 0;
+    min-width: 320px;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.newspaper{
+    font-family: 'Libre Baskerville', serif;
+}
+
+.headline{
+    font-family: 'Playfair Display', serif;
+}
+
+.newspaper-paper{
+    background-color: #f5f1e8;
+    background-image: radial-gradient(rgba(60, 50, 35, 0.09) 0.7px, transparent 0.7px);
+    background-size: 5px 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.18),
+    0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.newspaper-paper {
+  position: relative;
+  isolation: isolate;
+}
+
+.newsprint-desk{
+    background-image: url(https://imgs.search.brave.com/LkY_auqDUogBH19KIKWveHOKktxj_gCNKAMJukQfT-I/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9ncnVu/Z2UtdmludGFnZS1i/YWNrZ3JvdW5kLXBy/ZXNlbnRpbmctdmFy/aW91cy1vbGQtbmV3/c3BhcGVycy1hdHRh/Y2hlZC10by1ibGFj/ay1zdXJmYWNlLTM5/OTUxMjM2NC5qcGc);
+}
